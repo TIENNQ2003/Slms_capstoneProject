@@ -1,0 +1,148 @@
+.custom-card {
+  transition: box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.custom-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Bubble button */
+
+.custom-card:hover .bubble-button {
+  transform: translate(-50%, -8px);
+  opacity: 1;
+}
+
+.custom-card-2 {
+  height: 220px;
+  border-radius: 8;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.03);
+  transition: all 0.3s;
+}
+
+.custom-card-2:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.media-effect-pos {
+  border-radius: 4px;
+  text-align: center;
+}
+
+.media-effect-neg {
+  border-radius: 4px;
+  text-align: center;
+}
+
+.media-crisis-icon {
+  width: 25px;
+  height: 23px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: white;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.15);
+}
+
+/* Cảnh báo */
+.media-crisis-icon.type-1 {
+  background-color: #faa316;
+  padding: 0px 0px 3px 0px;
+  box-shadow: 0px 2px 3px 0px #ffba37;
+  /* cam */
+}
+
+/* Nghiêm trọng */
+.media-crisis-icon.type-2 {
+  background-color: #f8382e;
+  padding: 0px 0px 3px 0px;
+  box-shadow: 0px 2px 3px 0px #f8382e;
+  /* đỏ */
+}
+
+.custom-card-2 {
+  position: relative;
+  overflow: hidden;
+}
+
+.media-crisis-card-warning {
+  box-shadow: 0px 0px 2px 1px #f1b0355c;
+  background: #d2ac6905;
+}
+
+.media-crisis-card-major {
+  box-shadow: 0px 0px 2px 1px #e439395c;
+  background: #ff00000a;
+}
+
+.bubble-button {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 100%);
+  opacity: 0;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+/* Nội dung chính của bubble */
+.bubble-button button span {
+  display: inline-block;
+  background-color: #1890ff;
+  border: 1px solid #319cff;
+  color: rgb(255, 255, 255);
+  padding: 7px 14px;
+  border-radius: 12px;
+  font-size: 12px;
+  text-align: center;
+  position: relative;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Đuôi tam giác */
+.bubble-button button::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 6px solid #1890ff;
+}
+
+/* Hover để trồi lên */
+.custom-card-2:hover .bubble-button {
+  transform: translate(-50%, -10px);
+  opacity: 1;
+}
+
+.bubble-button button span:hover {
+  text-decoration: underline;
+}
+
+.link-hover:hover {
+  text-decoration: underline;
+  color: rgb(0, 81, 255);
+}
+
+.ai-warning-text {
+  background-color: #fff2e8;
+  /* Cam nhạt nhưng sáng hơn */
+  border-left: 5px solid #d4380d;
+  /* Cam đậm */
+  padding: 12px 14px;
+  color: #a8071a;
+  /* Đỏ cam đậm, dễ nhìn */
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 1.6;
+  font-weight: 500;
+}

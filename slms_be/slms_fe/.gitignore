@@ -1,0 +1,12 @@
+node_modules/ 
+
+.env.development
+
+yarn.lock 
+.idea/
+
+package-lock.json
+.vercel
+
+# dist output
+dist/

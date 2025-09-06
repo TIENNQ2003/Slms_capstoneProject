@@ -1,0 +1,24 @@
+.topic-detail-picker .ant-picker-input > input[disabled] {
+  color: #222 !important;
+  opacity: 1 !important;
+  background: #fff !important;
+  -webkit-text-fill-color: #222 !important;
+}
+
+.topic-detail-switch.ant-switch-disabled:not(.ant-switch-checked) {
+  background-color: #e6e6e6 !important;
+}
+
+.topic-detail-switch.ant-switch-disabled.ant-switch-checked {
+  background-color: #0470e5 !important;
+  border-color: #0470e5 !important;
+}
+
+.topic-detail-switch.ant-switch-disabled .ant-switch-handle {
+  opacity: 1 !important;
+}
+
+.topic-detail-switch.ant-switch-disabled .ant-switch-inner {
+  color: #222 !important;
+  opacity: 1 !important;
+}

@@ -1,0 +1,8 @@
+.hoverable {
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.hoverable:hover {
+  background: #fff;
+}

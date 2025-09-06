@@ -1,0 +1,13 @@
+.ai-warning-text {
+  background-color: #fff2e8;
+  /* Cam nhạt nhưng sáng hơn */
+  border-left: 5px solid #d4380d;
+  /* Cam đậm */
+  padding: 12px 14px;
+  color: #a8071a;
+  /* Đỏ cam đậm, dễ nhìn */
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 1.6;
+  font-weight: 500;
+}

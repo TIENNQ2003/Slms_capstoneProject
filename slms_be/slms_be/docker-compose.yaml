@@ -1,0 +1,40 @@
+services:
+  slms-api:
+    build:
+      context: .
+      dockerfile: SLMS.API/Dockerfile
+    ports:
+      - "5279:5279"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: http://+:5279
+      GOOGLE_APPLICATION_CREDENTIALS: /app/secrets/credentials.json
+      GOOGLE_TOKEN_PATH: /app/secrets/token.json
+    volumes:
+       - ./secrets/credentials.json:/app/secrets/credentials.json
+       - ./secrets/token.json:/app/secrets/token.json
+
+
+  slms-ai:
+    build:
+      context: .
+      dockerfile: SLMS.AI/Dockerfile
+    ports:
+      - "5072:5072"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      AI_MODEL_CONFIG_PATH: /app/configs/model-config.json
+    volumes:
+      - ./models:/app/models
+      - ./configs:/app/configs
+
+  slms-crawler:
+    build:
+      context: .
+      dockerfile: SLMS.Crawler/Dockerfile
+    ports:
+      - "5036:5036"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+    volumes:
+      - ./data:/app/data

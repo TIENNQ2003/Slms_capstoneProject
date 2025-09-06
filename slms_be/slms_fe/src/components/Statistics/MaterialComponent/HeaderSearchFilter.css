@@ -1,0 +1,18 @@
+.header-search-filter {
+  margin: 5px;
+}
+
+.recent-topics {
+  margin-top: 16px;
+}
+
+.recent-topics .ant-btn {
+  border-radius: 20px;
+  transition: all 0.3s;
+}
+
+.recent-topics .ant-btn:hover {
+  background-color: #e6f7ff;
+  color: #1890ff;
+  border-color: #91d5ff;
+}

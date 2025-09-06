@@ -1,0 +1,72 @@
+.upgrade-container {
+  padding: 40px 80px;
+  background-color: #f9fafe;
+  min-height: 100vh;
+  text-align: center;
+}
+
+.title {
+  color: #166fe5;
+  margin-bottom: 0;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #555;
+  display: block;
+  margin-bottom: 40px;
+}
+
+.plan-list {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.plan-card {
+  width: 320px;
+  background-color: white;
+  border: 1px solid #eaeaea;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease-in-out;
+}
+
+.plan-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.plan-card.highlight {
+  border: 2px solid #166fe5;
+}
+
+.price {
+  font-size: 24px;
+  font-weight: bold;
+  color: #166fe5;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  margin: 16px 0;
+}
+
+.features li {
+  margin-bottom: 8px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+
+.check-icon {
+  color: #52c41a;
+  margin-right: 8px;
+}
+
+.ant-table-cell {
+  background: none !important;
+}

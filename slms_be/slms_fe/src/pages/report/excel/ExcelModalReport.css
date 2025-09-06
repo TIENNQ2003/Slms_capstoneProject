@@ -1,0 +1,29 @@
+.excel-modal-container {
+  text-align: center;
+  padding: 12px;
+}
+
+.excel-title {
+  margin-bottom: 12px;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.excel-image {
+  margin: 24px 0;
+}
+
+.excel-description {
+  font-size: 14px;
+  display: block;
+  margin-bottom: 24px;
+  color: #555;
+}
+
+.excel-download-button {
+  background-color: #6ec1e4 !important;
+  /* Xanh nước biển nhạt */
+  border-color: #6ec1e4 !important;
+  font-weight: 500;
+  width: 180px;
+}

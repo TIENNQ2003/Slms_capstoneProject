@@ -1,0 +1,196 @@
+.pricing-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 40px 20px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+}
+
+.pricing-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+
+.package-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px 30px;
+  box-shadow: 0 10px 40px rgba(22, 111, 229, 0.1);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  flex: 1;
+  max-width: 400px;
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid rgba(22, 111, 229, 0.2);
+  cursor: pointer;
+}
+
+.package-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 60px rgba(22, 111, 229, 0.2);
+}
+
+.package-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.package-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(22, 111, 229, 0.1);
+  color: #166fe5;
+}
+
+.package-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #166fe5;
+  margin-bottom: 8px;
+}
+
+.package-subtitle {
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+  margin: 0;
+}
+
+.package-features {
+  flex: 1;
+  margin-bottom: 30px;
+}
+
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.feature-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #52c41a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.feature-text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.package-price {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.package-price-main {
+  font-size: 20px;
+  font-weight: bold;
+  color: #166fe5;
+  margin-bottom: 5px;
+}
+
+.package-price-sub {
+  font-size: 16px;
+  font-weight: normal;
+  color: #666;
+  margin-left: 5px;
+}
+
+.package-button {
+  width: 100%;
+  padding: 15px 20px;
+  border: 2px solid #166fe5;
+  background: transparent;
+  color: #166fe5;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+.package-button:hover {
+  background: #166fe5;
+  color: white;
+}
+
+/* PREMIUM */
+.premium-card {
+  background: linear-gradient(135deg, #166fe5 0%, #4fa8ff 100%);
+  box-shadow: 0 10px 40px rgba(22, 111, 229, 0.3);
+  color: white;
+  border: none;
+}
+
+.premium-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 60px rgba(22, 111, 229, 0.4);
+}
+
+.premium-icon {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.premium-title,
+.premium-price-main {
+  color: white;
+}
+
+.premium-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.premium-feature-text {
+  color: white;
+}
+
+.premium-price-sub {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.premium-button {
+  border: 2px solid white;
+  color: white;
+}
+
+.premium-button:hover {
+  background: white;
+  color: #166fe5;
+}
+
+.popular-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #ffd700;
+  color: #166fe5;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}

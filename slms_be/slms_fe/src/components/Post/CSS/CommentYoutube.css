@@ -1,0 +1,28 @@
+.ai-warning {
+  padding: 10px;
+  background-color: rgb(255 148 73);
+  color: rgb(255 255 255);
+  border-radius: 5px;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+.markdown-summary h3 {
+  color: #007BFF;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.markdown-summary ul {
+  padding-left: 20px;
+  margin-bottom: 12px;
+}
+
+.markdown-summary li {
+  margin-bottom: 6px;
+}
+
+.markdown-summary strong {
+  color: #333;
+}

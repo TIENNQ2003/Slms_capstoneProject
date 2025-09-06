@@ -1,0 +1,16 @@
+.reaction-list-2003 .ant-col {
+    width: 100% !important;
+}
+
+.reaction-list-2003 .ant-list-item {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* Buộc .ant-col chứa List full width */
+.reaction-list-2003 .ant-col {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+    width: 100% !important;
+}

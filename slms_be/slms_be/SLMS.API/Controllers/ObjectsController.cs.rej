@@ -1,0 +1,7 @@
+diff a/SLMS.API/Controllers/ObjectsController.cs b/SLMS.API/Controllers/ObjectsController.cs	(rejected hunks)
+@@ -1,4 +0,4 @@
+-﻿using Microsoft.AspNetCore.Http;
++using Microsoft.AspNetCore.Http;
+ using Microsoft.AspNetCore.Mvc;
+ using SLMS.Domain.Command.Objects;
+ using SLMS.Domain.Service.Interface.Objects;

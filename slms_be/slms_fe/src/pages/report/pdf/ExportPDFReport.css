@@ -1,0 +1,92 @@
+/* PdfReportConfigurator.css */
+
+/* @import 'tailwindcss'; */
+
+.pdf-configurator {
+  padding: 24px;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.config-header {
+  margin-bottom: 16px;
+}
+
+.config-header-bar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.restore-default {
+  margin-left: auto;
+  cursor: pointer;
+  font-weight: 500;
+  color: #166fe5 !important;
+}
+
+.option-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9f9f9;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #eaeaea;
+}
+
+.option-item-left {
+  display: flex;
+  align-items: center;
+}
+
+.generate-button {
+  background-color: #166fe5;
+  border-color: #166fe5;
+  height: 40px;
+  font-weight: bold;
+  font-size: 16px;
+  width: 160px !important;
+  float: right;
+}
+
+.about-section {
+  padding: 16px;
+  background: #f6f9fc;
+  border-radius: 8px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about-image {
+  width: 200px;
+  height: 200px;
+  align-self: center;
+  margin-bottom: 16px;
+}
+
+.about-paragraph {
+  font-size: 14px;
+  text-align: center;
+}
+
+.about-list {
+  list-style: none;
+  font-size: 13px;
+  padding-left: 20px;
+}
+
+.about-list li {
+  margin-bottom: 8px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.about-icon {
+  color: #166fe5;
+  margin-right: 8px;
+  font-size: 18px;
+  line-height: 1.4;
+}
